@@ -120,7 +120,8 @@ Our mission was to answer the following business questions using SQL and Power B
 
 ---
 
-### ⚓ *"Every treasure begins with a map. Ours began with 3.86 Million Orders."*
+# ⚓ Captain's Dashboard (Key Performance Indicators)
+
 
 | KPI | Value |
 |------|------:|
