@@ -18,9 +18,9 @@
 
 Every pirate sails the seas searching for treasure...
 
-Our crew searched through **3.8 Million Blinkit Orders** to uncover hidden business insights using **SQL** and visualize them with **Power BI**.
+Our crew explored over **3.85 million Blinkit order records** to uncover meaningful business insights using **SQL** and visualize them through **Power BI**.
 
-This project transforms raw transactional data into meaningful business decisions by analyzing:
+This project focuses on transforming raw transactional data into actionable business insights through:
 
 - 📈 Revenue Growth
 - 👥 Customer Behaviour
@@ -31,16 +31,47 @@ This project transforms raw transactional data into meaningful business decision
 
 ---
 
+# 📊 Power BI Dashboard Preview
+
+<div align="center">
+
+### Blinkit Business Overview
+
+<a href="./04_PowerBI_Dashboard/blinkit_dashboard.jpeg">
+<img src="./04_PowerBI_Dashboard/blinkit_dashboard.jpeg" alt="Blinkit Business Overview Dashboard" width="100%"/>
+</a>
+
+**Click the dashboard image to view it in full size.**
+
+</div>
+
+---
+
+# 🔗 Quick Access
+
+| Resource | Link |
+|----------|------|
+| 📊 Power BI Dashboard | [View Dashboard](./04_PowerBI_Dashboard/blinkit_dashboard.jpeg) |
+| 💻 SQL Queries | [View SQL Code](./03_SQL_Queries/Project_File.sql) |
+| 📁 Dataset | [Explore Dataset Folder](./01_Dataset/) |
+| 📑 Project Presentation | [View Presentation](./05_Presentation/Pirates%20Of%20Accio.pptx) |
+
+---
+
 # 🗺️ Treasure Map (Project Structure)
 
-```
+```text
 📦 Blinkit-SQL-Business-Analysis
-
-├── 📁 Dataset
-├── 📁 SQL Queries
-├── 📁 Dashboard
-├── 📁 Presentation
-├── 📁 Documentation
+│
+├── 📁 01_Dataset
+├── 📁 02_Database
+├── 📁 03_SQL_Queries
+│   └── Project_File.sql
+├── 📁 04_PowerBI_Dashboard
+│   └── blinkit_dashboard.jpeg
+├── 📁 05_Presentation
+│   └── Pirates Of Accio.pptx
+├── LICENSE
 └── README.md
 ```
 
@@ -48,9 +79,9 @@ This project transforms raw transactional data into meaningful business decision
 
 # ⚔️ Business Challenge
 
-Blinkit processes **millions of orders every year**.
+Analyzing millions of transactional records manually makes it difficult to identify meaningful business patterns.
 
-Looking at **3.8 Million rows manually** doesn't answer important business questions like:
+Our mission was to answer the following business questions using SQL and Power BI.
 
 - Which cities generate the highest revenue?
 - Which stores perform the best?
@@ -58,24 +89,21 @@ Looking at **3.8 Million rows manually** doesn't answer important business quest
 - Which payment methods are growing?
 - When does Blinkit receive maximum orders?
 - How efficient are deliveries?
-
-Our mission was to answer these questions using SQL.
+- Which customer segments contribute the most value?
+- How does revenue change over time?
 
 ---
 
 # 🎯 Project Objectives
 
-✅ Analyze Revenue Trends
-
-✅ Understand Customer Behaviour
-
-✅ Evaluate Store Performance
-
-✅ Measure Delivery Efficiency
-
-✅ Study Payment Preferences
-
-✅ Analyze Cancellation Patterns
+- Analyze revenue trends and business growth.
+- Understand customer purchasing behaviour.
+- Evaluate store and city-level performance.
+- Measure delivery efficiency.
+- Study payment preferences.
+- Analyze cancellation and return patterns.
+- Identify opportunities to improve customer retention.
+- Support data-driven business decisions.
 
 ---
 
@@ -84,10 +112,11 @@ Our mission was to answer these questions using SQL.
 | Attribute | Details |
 |------------|---------|
 | Dataset | Blinkit Orders |
-| Total Rows | 3.8 Million+ |
-| Duration | Jan 2022 – May 2026 |
+| Total Records | 3.85 Million+ |
+| Duration | January 2022 – May 2026 |
 | Database | MySQL |
-| Dashboard | Power BI |
+| Visualization | Power BI |
+| Analysis Type | Business & Data Analysis |
 
 ---
 
@@ -95,13 +124,13 @@ Our mission was to answer these questions using SQL.
 
 | KPI | Value |
 |------|------:|
-| GMV | ₹469 Cr |
+| Gross Merchandise Value (GMV) | ₹469 Cr |
 | Revenue | ₹392.40 Cr |
-| Orders | 3.8 Million |
-| Customers | 743,772 |
+| Total Orders | 3.85 Million+ |
+| Total Customers | 743,772 |
 | Average Order Value | ₹1,016 |
 | Average Rating | 4.25 ⭐ |
-| Avg Delivery Time | 18.99 mins |
+| Average Delivery Time | 18.99 mins |
 | Cancellation Rate | 1.87% |
 
 ---
@@ -110,43 +139,53 @@ Our mission was to answer these questions using SQL.
 
 ## 📈 Revenue & Growth
 
-- Total GMV
+- Gross Merchandise Value (GMV)
 - Revenue Trends
 - Month-over-Month Growth
-- Weekend Effect
+- Average Order Value
+- Weekend vs Weekday Performance
+- Yearly Revenue Analysis
 
 ---
 
 ## 👥 Customer Insights
 
-- User Tier Distribution
+- Customer Tier Distribution
 - Top Customers
-- Spending Behaviour
-- Ordering Trends
+- Customer Spending Behaviour
+- Ordering Patterns
+- Customer Retention
+- RFM Segmentation
+- Repeat Order Analysis
 
 ---
 
 ## 🏪 Store Performance
 
-- Top Cities
-- Store Performance
+- Top Performing Cities
+- Store-Level Performance
+- City-Wise GMV
 - Average Order Value
+- Order Distribution
 
 ---
 
 ## 🚚 Delivery Performance
 
-- Delivery Time Analysis
+- Average Delivery Time
 - Delivery Slot Analysis
 - Fastest Deliveries
+- Order Status Distribution
+- Peak Ordering Hours
 
 ---
 
 ## 💳 Payment Analysis
 
-- Payment Method Mix
+- Payment Method Distribution
 - UPI Growth
 - Platform Analysis
+- Customer Payment Preferences
 
 ---
 
@@ -154,90 +193,156 @@ Our mission was to answer these questions using SQL.
 
 - Cancellation Reasons
 - Return Reasons
-- City-wise Cancellation Rate
+- City-Wise Cancellation Rate
+- Order Cancellation Trends
 
 ---
 
 # 💻 SQL Skills Used
 
-✔ Aggregate Functions
+| SQL Concept | Application |
+|-------------|-------------|
+| Aggregate Functions | Calculating business KPIs |
+| GROUP BY | Category and city-level analysis |
+| HAVING | Filtering aggregated results |
+| CASE WHEN | Customer and order classification |
+| CTEs | Breaking down complex queries |
+| Window Functions | Growth and trend analysis |
+| Subqueries | Comparative analysis |
+| Ranking Functions | Identifying top performers |
+| Date Functions | Time-based analysis |
+| String Functions | Text processing |
+| Joins | Combining related data |
 
-✔ GROUP BY
+### 🔍 Explore the SQL Queries
 
-✔ HAVING
-
-✔ CASE WHEN
-
-✔ CTEs
-
-✔ Window Functions
-
-✔ Subqueries
-
-✔ Ranking Functions
-
-✔ Date Functions
-
-✔ String Functions
-
-✔ Joins
+[View Complete SQL Analysis](./03_SQL_Queries/Project_File.sql)
 
 ---
 
-# 📈 Dashboard
+# 📈 Power BI Dashboard Features
 
-The Power BI dashboard provides an interactive view of:
+The interactive Power BI report enables users to explore business performance through dynamic filters, KPI cards and visualizations.
 
-- Revenue
+### Key Performance Indicators
+
+- Total Orders
+- Total GMV
+- Total Customers
+- Average Order Value
+- Average Delivery Time
+
+### Interactive Visualizations
+
+- Year-Wise GMV Analysis
 - Peak Ordering Hours
-- Delivery Performance
-- Top Cities
-- Payment Analysis
-- Cancellation Trends
+- Order Status Distribution
+- Top 5 Cities by GMV
+- Delivery Slot Analysis
+- Customer Tier Analysis
+
+### Interactive Filters
+
+- Store City
+- Year
+
+### 🖥️ Dashboard
+
+[View Full-Size Dashboard](./04_PowerBI_Dashboard/blinkit_dashboard.jpeg)
 
 ---
 
 # 💡 Key Business Insights
 
-🏆 UPI is the most preferred payment method.
+🏆 **Payment Preferences**
 
-🏆 Evening hours receive maximum orders.
+UPI is the most preferred payment method among customers.
 
-🏆 October & November show festive sales spikes.
+🏆 **Peak Ordering Hours**
 
-🏆 Less than 2% cancellation rate indicates strong operational efficiency.
+Evening hours experience high order volumes, highlighting the need for efficient resource allocation.
 
-🏆 Mumbai, Delhi and Bengaluru contribute the highest revenue.
+🏆 **Seasonal Trends**
+
+October and November show sales spikes that may be associated with festive demand.
+
+🏆 **Cancellation Analysis**
+
+The overall cancellation rate is below 2%.
+
+🏆 **Geographical Performance**
+
+Mumbai, Delhi and Bengaluru are among the highest revenue-contributing cities.
 
 ---
 
 # 🚀 Business Recommendations
 
-- Improve inventory planning.
-- Increase delivery partners during peak hours.
-- Promote digital payments.
-- Reward loyal customers.
-- Optimize discount strategies.
-- Expand Express Delivery.
-- Reduce cancellations by improving stock availability.
+| Business Area | Recommendation |
+|---------------|----------------|
+| Inventory Management | Improve inventory planning based on demand trends. |
+| Delivery Operations | Increase delivery partner availability during peak hours. |
+| Customer Retention | Introduce targeted loyalty and reward programs. |
+| Payment Experience | Improve the digital payment experience. |
+| Marketing | Develop targeted campaigns for high-value customers. |
+| Cancellation Reduction | Improve stock availability and order accuracy. |
+| Sales Growth | Optimize discount strategies based on customer behaviour. |
+| Delivery Expansion | Evaluate express delivery opportunities in high-demand locations. |
 
 ---
 
-# 🛠 Tech Stack
+# 🛠️ Tech Stack
 
-- MySQL
-- Power BI
-- Microsoft Excel
-- Git & GitHub
+<div align="center">
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+</div>
+
+| Tool | Purpose |
+|------|---------|
+| MySQL | Data Extraction and Business Analysis |
+| Power BI | Interactive Dashboard Development |
+| Microsoft Excel | Data Exploration and Validation |
+| Git & GitHub | Version Control and Project Documentation |
+
+---
+
+# 🧠 Skills Demonstrated
+
+- SQL Query Optimization and Analysis
+- Exploratory Data Analysis
+- Data Visualization
+- Business Intelligence
+- Customer Segmentation
+- RFM Analysis
+- Customer Retention Analysis
+- KPI Monitoring
+- Dashboard Development
+- Business Problem Solving
+- Data Storytelling
+- Team Collaboration
+
+---
+
+# 📑 Project Presentation
+
+Explore our complete project presentation covering business challenges, analytical findings and recommendations.
+
+### [📥 View Project Presentation](./05_Presentation/Pirates%20Of%20Accio.pptx)
 
 ---
 
 # 👨‍💻 Crew Members
 
-| Captain | Crew |
-|----------|------|
-| Narendra Jogi | Manoj |
-|  | Amar |
+| Role | Name |
+|------|------|
+| 🏴‍☠️ Captain | [Narendra Jogi](https://github.com/Narendra-Jogi) |
+| ⚓ Crew Member | Manoj |
+| ⚓ Crew Member | Amar |
 
 ---
 
@@ -257,6 +362,6 @@ The Power BI dashboard provides an interactive view of:
 
 ## We searched for Insights."
 
-⭐ If you enjoyed this project, don't forget to Star this repository!
+### ⭐ If you enjoyed this project, don't forget to star this repository!
 
 </div>
