@@ -7,7 +7,7 @@
 
 <img src="https://img.shields.io/badge/SQL-MySQL-blue?style=for-the-badge&logo=mysql"/>
 <img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=for-the-badge&logo=powerbi"/>
-<img src="https://img.shields.io/badge/Rows-3.8M+-green?style=for-the-badge"/>
+<<img src="https://img.shields.io/badge/Orders-3.86M-green?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
 
 </div>
@@ -120,18 +120,22 @@ Our mission was to answer the following business questions using SQL and Power B
 
 ---
 
-# ⚓ Captain's Dashboard (KPIs)
+### ⚓ *"Every treasure begins with a map. Ours began with 3.86 Million Orders."*
 
 | KPI | Value |
 |------|------:|
-| Gross Merchandise Value (GMV) | ₹469 Cr |
-| Revenue | ₹392.40 Cr |
-| Total Orders | 3.85 Million+ |
-| Total Customers | 743,772 |
-| Average Order Value | ₹1,016 |
-| Average Rating | 4.25 ⭐ |
-| Average Delivery Time | 18.99 mins |
-| Cancellation Rate | 1.87% |
+| 📦 Total Orders | 3.86 Million |
+| 💰 Total GMV (Power BI) | ₹3.92 Billion (₹392 Cr) |
+| 👥 Total Customers | 744K |
+| 🛒 Average Order Value | ₹1,017 |
+| ⭐ Average Rating | 4.25 |
+| 🚚 Average Delivery Time | 18.99 mins |
+| ✅ Delivered Orders | 95.37% |
+| ❌ Cancellation Rate | 1.87% |
+
+*Dashboard values are rounded for presentation.*
+
+---
 
 ---
 
